@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EstateConcierge | Premium Property Rentals</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error": "#ba1a1a",
+              "inverse-primary": "#a9c7ff",
+              "on-surface-variant": "#424752",
+              "surface-container-high": "#e7e8f0",
+              "on-secondary-container": "#006e6e",
+              "secondary": "#006a6a",
+              "on-primary-container": "#c8daff",
+              "on-tertiary-container": "#ffd0b7",
+              "error-container": "#ffdad6",
+              "primary": "#00478d",
+              "tertiary-container": "#9c4600",
+              "surface-variant": "#e1e2ea",
+              "tertiary-fixed": "#ffdbc9",
+              "on-tertiary-fixed": "#331200",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#eff0f8",
+              "inverse-surface": "#2e3037",
+              "primary-fixed-dim": "#a9c7ff",
+              "on-background": "#191c21",
+              "on-tertiary": "#ffffff",
+              "surface": "#f9f9ff",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "on-surface": "#191c21",
+              "on-secondary-fixed": "#002020",
+              "background": "#f9f9ff",
+              "secondary-fixed": "#93f2f2",
+              "outline": "#727783",
+              "on-error": "#ffffff",
+              "surface-container-low": "#f2f3fb",
+              "surface-tint": "#005db6",
+              "surface-container": "#ecedf6",
+              "on-tertiary-fixed-variant": "#763300",
+              "secondary-container": "#90efef",
+              "on-primary-fixed": "#001b3d",
+              "surface-bright": "#f9f9ff",
+              "secondary-fixed-dim": "#76d6d5",
+              "surface-container-highest": "#e1e2ea",
+              "on-primary": "#ffffff",
+              "primary-fixed": "#d6e3ff",
+              "surface-dim": "#d8dae2",
+              "on-secondary-fixed-variant": "#004f4f",
+              "tertiary-fixed-dim": "#ffb68d",
+              "on-primary-fixed-variant": "#00468c",
+              "tertiary": "#773400",
+              "primary-container": "#005eb8",
+              "outline-variant": "#c2c6d4"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased max-w-[375px] mx-auto shadow-2xl min-h-screen overflow-x-hidden">
+<!-- Top Navigation (Shared Component Integration) -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+<div class="flex justify-between items-center px-6 py-4">
+<span class="text-xl font-extrabold tracking-tighter text-blue-700">EstateConcierge</span>
+<div class="flex items-center gap-4">
+<button class="p-2 bg-slate-100/50 rounded-full">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+<button class="p-2 bg-slate-100/50 rounded-full">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: Editorial & Asymmetric -->
+<section class="px-6 py-8">
+<div class="relative mb-12">
+<h1 class="font-headline text-4xl font-extrabold tracking-tight text-on-surface leading-[1.1] mb-6">
+                    Find your <span class="text-primary italic">signature</span> home.
+                </h1>
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden mb-6 bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="Modern minimalist architectural villa with large glass windows and warm interior lighting during dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBywNQAwTUW6Lo8f54bt52ESpNNQ11s4DgECnhGElqqhjtk3YujG2C-il8_JE6dMIEMx_UAHhFxop__lf05RBsO2ZSjBsG5fDab-3qiwbve4czvdGR_xCnPUIU6Jr1_l26y2-0L0dlNwNHUtXdMNqKeysxV4mH4aRpFvJDD6T99UI9__b9WqK6Crv_XbFX_TBCk315rwyCh_54zi_X-_9Aeq66Dn0oE4kBJeVcyjPmjqJ6ZX7NmIuKDU9fpGD2Sd4uefWZLawRywMpM"/>
+<!-- Overlapping Floating Element -->
+<div class="absolute -bottom-4 -right-2 w-32 h-32 rounded-md overflow-hidden border-4 border-surface shadow-xl bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Close up of a luxury infinity pool overlooking a sun-drenched valley landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdSVO35mhcnj4BHI9nlggOw-0oWy4MVPhsezXPw4lp4QLkbKyTt2pYfwStFT_5iBUbBbTjWPxFCRE2ROKOZqbRcOZkIlS7_1MGKhDxWkS-yJxAxcgFS7G8izsv4bR--8U57MPCmmzLhYYcOdOSvGoTgbtHAKOnic9vzviyZobOXSVT58LLkZfuN_oKy1egd67F11t3BIsPj2aJtbdvmzL-MUmDm-MqJCJ9D93KNJurR6HBlv9aiMzBphu1NQ3uJ92f7W96-TkwaNe6"/>
+</div>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                    Curation meets comfort. Discover hand-picked rentals that define a lifestyle, not just a stay.
+                </p>
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary h-12 rounded-full font-semibold shadow-lg active:scale-95 transition-all">
+                    Browse Collections
+                </button>
+</div>
+</section>
+<!-- Search Pill -->
+<section class="px-6 mb-12">
+<div class="bg-surface-container-highest rounded-full px-6 py-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">location_on</span>
+<span class="text-on-surface-variant font-medium">Where to next?</span>
+<div class="ml-auto w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-sm">tune</span>
+</div>
+</div>
+</section>
+<!-- Featured Properties: Elegant Cards -->
+<section class="bg-surface-container-low py-12 px-6">
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-tertiary font-bold tracking-widest text-[10px] uppercase">Curated</span>
+<h2 class="font-headline text-2xl font-bold">New Arrivals</h2>
+</div>
+<span class="text-tertiary text-sm font-semibold border-b-2 border-tertiary/20 pb-0.5">View all</span>
+</div>
+<div class="space-y-12">
+<!-- Property Card 1 -->
+<div class="group">
+<div class="relative mb-4">
+<div class="absolute top-4 left-4 z-10 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            New Listing
+                        </div>
+<div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-active:scale-105 transition-transform duration-500" data-alt="Scandinavian style white wooden cottage with large windows in a lush green pine forest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzDr0wUkwF3G7sWY2TqaX26MrPc6P7_BL5CBIHbtCBbMljhlPhVgYx3ybmGM3TteW5P_NHAOsTPQNI0ybjaXIuYBEzo_OuzPz40yMCCJq_KmAfU9Eji1j0McBPHeYEWJ1BnPosncG7DCOYvwWdiXwKnTCc_UA1GcBuo0RdgWqQtWT3aQPCHkC0pqxaIYKEkkBVADXXusnFgTymGaEYM8zmDn-jhuNLQBf--DWqPIdAmSR2-IfmvY4PRB3ykQoI_hIQfjT2s9ey_Dof"/>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">The Pine Retreat</h3>
+<span class="font-headline font-bold text-primary">$4,200/mo</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-xs">location_on</span>
+<span>Aspen, Colorado</span>
+</div>
+<div class="flex gap-4 mt-4 text-xs font-medium text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">bed</span>3 Beds</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">bathtub</span>2 Baths</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">square_foot</span>1,800 sqft</span>
+</div>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="group">
+<div class="relative mb-4">
+<div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-active:scale-105 transition-transform duration-500" data-alt="Luxury coastal apartment balcony with modern outdoor furniture overlooking a turquoise ocean" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWCQ6Gg4zA2CcP0AHHqXJaSSK4w8y1ZRTVdPeeCOmG07SXwojeA6_ORJufx1f0heqcyvwwL0p91TbWy_9WVUcz_06Unj2_hh1h54x0mjy5fw0iQolSB8bK2ZOFqUqnQ5fzzjAaJ1GDobzNU4MVM7MFlhYSogF-1g1VJls--xnrx8dkLZuQl2-Qxq55rLAa1sMq7zPQsym5mpHb2RUi34j2yZnLJ0TOy32y7xaxX25Q9r3_2m600fo2dWbRABzYRwRIRZbcoX5RrDZg"/>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Azure Horizon</h3>
+<span class="font-headline font-bold text-primary">$6,800/mo</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-xs">location_on</span>
+<span>Malibu, California</span>
+</div>
+<div class="flex gap-4 mt-4 text-xs font-medium text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">bed</span>2 Beds</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">bathtub</span>2 Baths</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">waves</span>Beachfront</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-20 px-6">
+<h2 class="font-headline text-2xl font-bold mb-8">Common Questions</h2>
+<div class="space-y-4">
+<div class="p-4 rounded-md bg-surface transition-all duration-300">
+<div class="flex justify-between items-center">
+<h4 class="font-semibold text-on-surface">How do I book a tour?</h4>
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+</div>
+<div class="p-6 rounded-md bg-surface-container-low">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-semibold text-on-surface">Is concierge service included?</h4>
+<span class="material-symbols-outlined text-primary">remove</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                        Yes, all signature listings include 24/7 dedicated support for maintenance, moving logistics, and local dining reservations.
+                    </p>
+</div>
+<div class="p-4 rounded-md bg-surface transition-all duration-300">
+<div class="flex justify-between items-center">
+<h4 class="font-semibold text-on-surface">What are the lease terms?</h4>
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-6 py-12">
+<div class="bg-primary-container rounded-lg p-8 text-center">
+<h3 class="font-headline text-2xl font-bold text-on-primary-fixed mb-4">Ready to find your home?</h3>
+<p class="text-on-primary-fixed-variant mb-8 text-sm">
+                    Join our exclusive list for early access to premium listings and curated neighborhoods.
+                </p>
+<button class="w-full bg-surface-container-lowest text-primary font-bold h-12 rounded-full shadow-md active:scale-95 transition-all">
+                    Sign Up Now
+                </button>
+</div>
+</section>
+<!-- Footer (Shared Component Integration) -->
+<footer class="w-full py-12 px-6 mt-12 bg-slate-50 border-t border-slate-200/20">
+<div class="flex flex-col gap-8">
+<div>
+<span class="text-lg font-bold text-slate-900">EstateConcierge</span>
+<p class="mt-2 text-sm text-slate-500 max-w-[240px]">Redefining the rental experience with editorial curation and premium service.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<a class="text-sm text-slate-500 hover:text-blue-600 transition-colors" href="#">About</a>
+<a class="text-sm text-slate-500 hover:text-blue-600 transition-colors" href="#">FAQ</a>
+<a class="text-sm text-slate-500 hover:text-blue-600 transition-colors" href="#">Contact Us</a>
+<a class="text-sm text-slate-500 hover:text-blue-600 transition-colors" href="#">Privacy</a>
+</div>
+<p class="text-xs text-slate-400 mt-4">© 2024 EstateConcierge. All rights reserved.</p>
+</div>
+</footer>
+</main>
+<!-- Bottom Navigation (Mobile Specific) -->
+<div class="fixed bottom-0 w-full glass-nav shadow-[0_-4px_10px_rgba(0,0,0,0.03)] flex justify-around items-center py-3 px-2 z-50">
+<div class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="text-[10px] font-bold mt-1">Explore</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] font-medium mt-1">Saved</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-medium mt-1">Inbox</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium mt-1">Profile</span>
+</div>
+</div>
+</body></html>
